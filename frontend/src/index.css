@@ -1,0 +1,483 @@
+:root {
+
+  --text: #686779;
+  --text-h: #211d35;
+  --bg: #f7f7fc;
+  --border: #e8e6f0;
+  --accent: #5b57df;
+  --accent-bg: rgba(91, 87, 223, 0.1);
+  --accent-border: rgba(91, 87, 223, 0.35);
+
+  --social-bg: rgba(244, 243, 236, 0.5);
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+#root {
+  width: 1126px;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  border-inline: 1px solid var(--border);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+
+p {
+  margin: 0;
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+}
+
+
+/* ===== Nexa Main Layout ===== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #f7f7fc;
+}
+
+#root {
+  width: 100%;
+  max-width: 1380px;
+  margin: 0 auto;
+  padding: 24px;
+  border: none;
+}
+
+.nexa-page {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding-bottom: 40px;
+}
+
+.nexa-header {
+  text-align: center;
+  padding: 12px 0;
+}
+
+.nexa-header h1 {
+  color: #5b57df;
+  font-size: 38px;
+  font-weight: 750;
+  margin: 0;
+  letter-spacing: -1px;
+}
+
+.nexa-header span {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #858197;
+  font-weight: 600;
+}
+
+/* ===== Common Cards ===== */
+
+.voice-card,
+.reminders-section,
+.memory-assistant {
+  background: #ffffff;
+  border: 1px solid #e9e7f0;
+  border-radius: 24px;
+  padding: 36px;
+  box-shadow: 0 10px 35px rgba(40, 35, 90, 0.045);
+}
+
+/* ===== Voice Section ===== */
+
+.voice-card {
+  text-align: center;
+  padding: 42px 30px;
+}
+
+.voice-icon {
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+.voice-card h2 {
+  font-size: 27px;
+  font-weight: 650;
+  margin-bottom: 8px;
+}
+
+.voice-card>p {
+  color: #858197;
+  margin-bottom: 22px;
+}
+
+.language-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 26px 0;
+}
+
+.language-list span {
+  background: #f0efff;
+  color: #5b57df;
+  border-radius: 30px;
+  padding: 10px 17px;
+  font-size: 14px;
+}
+
+/* ===== Buttons ===== */
+
+button {
+  border: none;
+  border-radius: 12px;
+  background: #5b57df;
+  color: white;
+  padding: 13px 22px;
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background: #4642c4;
+  transform: translateY(-1px);
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.record-button {
+  min-width: 205px;
+  padding: 17px 25px;
+  font-size: 16px;
+}
+
+.stop-button {
+  background: #dc4b62;
+}
+
+.stop-button:hover {
+  background: #c43850;
+}
+
+/* ===== Inputs and Textareas ===== */
+
+input,
+textarea {
+  font: inherit;
+  color: #29263b;
+  border: 1px solid #dcd9e8;
+  border-radius: 11px;
+  padding: 12px 15px;
+  background: #ffffff;
+  outline: none;
+  max-width: 100%;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #7772ed;
+  box-shadow: 0 0 0 3px rgba(91, 87, 223, 0.1);
+}
+
+textarea {
+  width: 100%;
+  resize: vertical;
+  margin: 12px 0;
+}
+
+input[type="datetime-local"] {
+  margin: 10px 0;
+  width: 100%;
+  max-width: 320px;
+}
+
+/* ===== Extraction Results ===== */
+
+.extraction-results {
+  margin-top: 25px;
+  padding: 24px;
+  background: #fafaff;
+  border: 1px solid #eeecf8;
+  border-radius: 16px;
+  text-align: left;
+}
+
+.extraction-results h3 {
+  color: #292544;
+  margin-bottom: 20px;
+}
+
+.extraction-results h4 {
+  color: #5b57df;
+  margin: 20px 0 7px;
+}
+
+.extraction-results p {
+  line-height: 1.7;
+}
+
+/* ===== Task Reminder ===== */
+
+.task-reminder-item {
+  padding: 16px;
+  margin: 12px 0;
+  border: 1px solid #e9e7f0;
+  border-radius: 13px;
+  background: white;
+}
+
+.task-reminder-item label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 12px;
+  color: #686779;
+}
+
+/* ===== Section Headings ===== */
+
+.memory-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 26px;
+}
+
+.memory-heading>span {
+  font-size: 32px;
+}
+
+.memory-heading p {
+  color: #858197;
+}
+
+/* ===== Reminders Dashboard ===== */
+
+.reminders-section {
+  text-align: center;
+}
+
+.reminder-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+  text-align: left;
+}
+
+.reminder-card {
+  padding: 22px;
+  background: #fafaff;
+  border: 1px solid #e9e7f0;
+  border-radius: 16px;
+  transition: 0.2s ease;
+}
+
+.reminder-card:hover {
+  border-color: #c8c5f4;
+  transform: translateY(-2px);
+}
+
+.reminder-card h3 {
+  font-size: 17px;
+  color: #292544;
+  margin: 0 0 12px;
+}
+
+.reminder-card p {
+  font-size: 14px;
+  margin: 8px 0;
+  color: #777387;
+}
+
+.reminder-card button {
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+/* ===== Memory Assistant ===== */
+
+.memory-assistant {
+  text-align: center;
+}
+
+.question-box {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.question-box input {
+  flex: 1;
+  min-width: 0;
+}
+
+.answer-box {
+  margin-top: 24px;
+  padding: 24px;
+  text-align: left;
+  border-radius: 16px;
+  background: #fafaff;
+  border: 1px solid #eeecf8;
+}
+
+.answer-box h3 {
+  color: #5b57df;
+  margin-bottom: 12px;
+}
+
+.memory-sources {
+  margin-top: 24px;
+}
+
+.source-card {
+  background: white;
+  border: 1px solid #e9e7f0;
+  border-radius: 12px;
+  padding: 16px;
+  margin-top: 12px;
+}
+
+.source-card span {
+  font-size: 13px;
+  font-weight: 700;
+  color: #5b57df;
+}
+
+.source-card p {
+  margin: 10px 0;
+}
+
+.source-card small {
+  color: #858197;
+}
+
+/* ===== Messages and Footer ===== */
+
+.success-message {
+  color: #16834b;
+  margin: 12px 0;
+}
+
+.error-message {
+  color: #d43f54;
+  margin: 12px 0;
+}
+
+footer {
+  text-align: center;
+  color: #89869a;
+  font-size: 13px;
+  padding: 12px;
+}
+
+/* ===== Responsive Layout ===== */
+
+@media (max-width: 650px) {
+  #root {
+    padding: 12px;
+  }
+
+  .nexa-page {
+    gap: 18px;
+  }
+
+  .voice-card,
+  .reminders-section,
+  .memory-assistant {
+    padding: 24px 17px;
+    border-radius: 18px;
+  }
+
+  .question-box {
+    flex-direction: column;
+  }
+
+  .question-box button {
+    width: 100%;
+  }
+
+  .memory-heading {
+    gap: 9px;
+  }
+
+  .reminder-list {
+    grid-template-columns: 1fr;
+  }
+}

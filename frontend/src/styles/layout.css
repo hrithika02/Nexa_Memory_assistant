@@ -1,0 +1,169 @@
+#root {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+.app-layout {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+    padding: 16px;
+    gap: 0;
+    background: linear-gradient(135deg, #f7f1ff, #eee5ff);
+}
+
+.sidebar {
+    width: 210px;
+    min-width: 210px;
+    min-height: calc(100vh - 32px);
+    padding: 28px 20px;
+    display: flex;
+    flex-direction: column;
+    background: rgba(255, 255, 255, 0.65);
+    border: 1px solid white;
+    border-radius: 28px 0 0 28px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.brand-icon {
+    font-size: 32px;
+    font-weight: 900;
+    color: var(--primary);
+}
+
+.brand-caption {
+    color: var(--text-secondary);
+    line-height: 1.5;
+    margin: 12px 0 30px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    width: 100%;
+    padding: 14px;
+    border-radius: 15px;
+    background: transparent;
+    color: var(--text-primary);
+    text-align: left;
+    font-weight: 500;
+}
+
+.nav-item:hover,
+.nav-item.active {
+    background: #e8dcff;
+    color: var(--primary-dark);
+    transform: none;
+}
+
+.premium-card {
+    margin-top: auto;
+    padding: 16px;
+    background: linear-gradient(135deg, #f1dcff, #e7d5ff);
+    border-radius: 20px;
+}
+
+.premium-card h3 {
+    font-size: 15px;
+}
+
+.premium-card p {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.premium-card button {
+    width: 100%;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+}
+
+.profile-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #dfcaff;
+    font-weight: 700;
+}
+
+.profile strong,
+.profile small {
+    display: block;
+    font-size: 12px;
+}
+
+.profile small {
+    color: var(--text-secondary);
+    margin-top: 4px;
+}
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 35px 40px;
+    background: rgba(255, 255, 255, 0.35);
+    border: 1px solid white;
+    border-radius: 0 28px 28px 0;
+}
+
+.mobile-navbar {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .app-layout {
+        padding: 8px;
+    }
+
+    .sidebar {
+        display: none;
+    }
+
+    .main-content {
+        width: 100%;
+        padding: 20px 14px 90px;
+        border-radius: 22px;
+    }
+
+    .mobile-navbar {
+        display: flex;
+        position: fixed;
+        bottom: 8px;
+        left: 8px;
+        right: 8px;
+        z-index: 100;
+        justify-content: space-around;
+        padding: 12px 5px;
+        background: rgba(255, 255, 255, 0.95);
+        border-radius: 20px;
+        box-shadow: var(--shadow-card);
+    }
+}

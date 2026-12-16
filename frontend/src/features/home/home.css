@@ -1,0 +1,153 @@
+.home-page {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+/* Welcome */
+
+.welcome-section {
+    min-height: 175px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.welcome-section h1 {
+    font-size: clamp(28px, 3vw, 38px);
+    line-height: 1.2;
+    letter-spacing: -1px;
+    margin: 0 0 12px;
+    color: var(--text-primary);
+}
+
+.welcome-section p {
+    font-size: 16px;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+.assistant-illustration {
+    width: 240px;
+}
+
+/* Assistant input */
+
+.assistant-input {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid white;
+    border-radius: 24px;
+    padding: 16px;
+    box-shadow: var(--shadow-card);
+}
+
+.assistant-input input {
+    width: 100%;
+    border: none;
+    background: transparent;
+    font-size: 17px;
+}
+
+.assistant-input input:focus {
+    box-shadow: none;
+}
+
+.quick-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.quick-actions button {
+    background: #f0e7ff;
+    color: var(--primary-dark);
+    border-radius: 30px;
+    font-size: 13px;
+}
+
+/* Voice assistant */
+
+.voice-assistant {
+    min-height: 350px;
+    padding: 45px 20px;
+    border-radius: 25px;
+    background: var(--gradient-voice);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(75, 40, 130, 0.2);
+}
+
+.voice-assistant h2 {
+    font-size: 21px;
+    margin: 18px 0 8px;
+}
+
+.voice-assistant p {
+    color: #ded0ff;
+}
+
+.voice-animation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 145px;
+    height: 145px;
+    border-radius: 50%;
+    background: rgba(160, 100, 255, 0.15);
+    box-shadow: 0 0 0 15px rgba(160, 100, 255, 0.08);
+}
+
+.microphone-button {
+    width: 95px;
+    height: 95px;
+    border-radius: 50%;
+    font-size: 35px;
+    border: 3px solid #bda0ff;
+    background: linear-gradient(135deg, #9255ff, #6734d7);
+    box-shadow: 0 0 25px rgba(170, 120, 255, 0.6);
+}
+
+.voice-language {
+    margin-top: 15px;
+    padding: 10px 18px;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 30px;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .welcome-section {
+        min-height: 140px;
+    }
+
+    .welcome-section h1 {
+        font-size: 28px;
+    }
+
+    .assistant-illustration {
+        display: none;
+    }
+
+    .quick-actions {
+        justify-content: space-between;
+    }
+
+    .quick-actions button {
+        flex: 1;
+        padding: 10px 7px;
+        font-size: 11px;
+    }
+
+    .voice-assistant {
+        min-height: 300px;
+    }
+}

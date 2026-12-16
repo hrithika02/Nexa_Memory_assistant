@@ -1,0 +1,26 @@
+:root {
+    --primary: #8247f5;
+    --primary-dark: #6334d8;
+    --primary-light: #eee5ff;
+
+    --background: #f5efff;
+    --surface: #ffffff;
+    --surface-soft: #f8f3ff;
+
+    --text-primary: #171333;
+    --text-secondary: #716b89;
+
+    --border: #e8ddf8;
+
+    --gradient-main:
+        linear-gradient(135deg, #f8f3ff, #e9ddff);
+
+    --gradient-voice:
+        linear-gradient(135deg, #30204f, #6740aa);
+
+    --shadow-card:
+        0 12px 35px rgba(91, 53, 160, 0.10);
+
+    --radius-card: 24px;
+    --radius-button: 14px;
+}
